@@ -169,27 +169,28 @@ Open frontend/index.html using VS Code Live Server.
 - Revoked
 
 ## Project Screenshots
+## Project Screenshots
 
-### Home Page
-![Home Page](screenshots/home.png)
+### 1. Home Page
+![Home Page](./screenshots/home.png)
 
-### Application Request
-![Application Request](screenshots/request.png)
+### 2. Application Request
+![Application Request](./screenshots/request.png)
 
-### Track Application
-![Track Application](screenshots/track.png)
+### 3. Track Application
+![Track Application](./screenshots/track.png)
 
-### Certificate Verification
-![Certificate Verification](screenshots/verify.png)
+### 4. Certificate Verification
+![Certificate Verification](./screenshots/verify.png)
 
-### Admin Login
-![Admin Login](screenshots/admin-login.png)
+### 5. Admin Login
+![Admin Login](./screenshots/admin-login.png)
 
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+### 6. Admin Dashboard
+![Admin Dashboard](./screenshots/admin-dashboard.png)
 
-### Certificate Management
-![Certificate Management](screenshots/certificates.png)
+### 7. Certificate Management
+![Certificate Management](./screenshots/certificates.png)
 
 ## Project Details
 Full Stack Development Internship Project – ELEVATE SDE Task 4.
