@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/applications
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Rahul Kumar\",\r
+
+    \  \"phone\": \"9876543210\",\r
+
+    \  \"gender\": \"Male\",\r
+
+    \  \"city\": \"Kolkata\",\r
+
+    \  \"state\": \"West Bengal\"\r
+
+    }"
+order: 1000

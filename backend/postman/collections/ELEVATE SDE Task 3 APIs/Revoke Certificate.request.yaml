@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/applications
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Amit Kumar\",\r
+
+    \  \"phone\": \"9876543211\",\r
+
+    \  \"gender\": \"Male\",\r
+
+    \  \"city\": \"Patna\",\r
+
+    \  \"state\": \"Bihar\"\r
+
+    }"
+order: 9000

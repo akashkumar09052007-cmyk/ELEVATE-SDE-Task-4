@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:5000/api/admin/applications/APP-826e6101-5a91-4e84-b8f1-3b30f4e05236/reject
+description: ""
+url: http://localhost:5000/api/admin/applications/APP-826e6101-5a91-4e84-b8f1-3b30f4e05236/reject
+method: PATCH
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_131e}}"
+order: 10000

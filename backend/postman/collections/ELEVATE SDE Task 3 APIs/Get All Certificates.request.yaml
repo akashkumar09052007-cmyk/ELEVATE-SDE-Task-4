@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/admin/certificates/CERT-f57c1c05-920d-46a3-8d8e-5378b59b9b4b/revoke
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_131e}}"
+order: 8000

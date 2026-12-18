@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/admin/applications/APP-ce87ef81-d48c-4c98-98b8-ded12449660f/approve
+method: PATCH
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_131e}}"
+order: 5000

@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/admin/applications
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_131e}}"
+order: 4000

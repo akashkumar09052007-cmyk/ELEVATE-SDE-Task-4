@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/certificates/verify/CERT-f57c1c05-920d-46a3-8d8e-5378b59b9b4b
+method: GET
+order: 6000
