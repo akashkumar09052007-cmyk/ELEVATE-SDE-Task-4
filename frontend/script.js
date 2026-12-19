@@ -4,7 +4,7 @@
 
 // ---------- 1. API CONFIGURATION ----------
 
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://credvault-backend-8yoy.onrender.com";
 
 let isAdmin = !!sessionStorage.getItem("adminToken");
 let applications = [];
@@ -335,7 +335,7 @@ async function trackApp() {
     button.textContent = "Searching...";
 
     try {
-        const url = "http://localhost:5000/api/applications/track/" +
+        const url = "https://credvault-backend-8yoy.onrender.com/api/applications/track/" +
             encodeURIComponent(applicationId);
 
         console.log("Application ID:", JSON.stringify(applicationId));
