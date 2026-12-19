@@ -4,7 +4,7 @@
 
 // ---------- 1. API CONFIGURATION ----------
 
-const API_BASE_URL = "https://credvault-backend-8yoy.onrender.com";
+const API_BASE_URL = "https://credvault-backend-8yoy.onrender.com/api";
 
 let isAdmin = !!sessionStorage.getItem("adminToken");
 let applications = [];
