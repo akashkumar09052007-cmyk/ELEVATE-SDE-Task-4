@@ -184,12 +184,20 @@ MongoDB contains the following collections:
 Screenshots of the following modules can be added to the `screenshots/` folder:
 
 1. Home Page
+![Home Page](screenshots/home.png)
 2. Application Request
+![Application Request](screenshots/request.png)
 3. Track Application
+![Track Application](screenshots/track.png)
 4. Certificate Verification
+![Certificate Verification](screenshots/verify.png)
 5. Admin Login
+![Admin Login](screenshots/admin-login.png)
 6. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
 7. Certificate Management
+![Certificate Management](screenshots/certificates.png)
 
 ## 🎓 Project Details
 
