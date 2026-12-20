@@ -16,25 +16,22 @@ async function createAdmin() {
             throw new Error("Admin credentials missing in .env");
         }
 
-        const existingAdmin = await Admin.findOne({ username });
-
-        if (existingAdmin) {
-            console.log("Admin already exists!");
-            return;
-        }
-
         const hashedPassword = await bcrypt.hash(password, 10);
 
-        await Admin.create({
+        await Admin.findOneAndUpdate({ username }, {
             username,
             password: hashedPassword
+        }, {
+            upsert: true,
+            new: true,
+            runValidators: true
         });
 
-        console.log("Admin created successfully!");
+        console.log("Admin created/updated successfully!");
         console.log("Username:", username);
 
     } catch (error) {
-        console.error("Error creating admin:", error.message);
+        console.error("Error:", error.message);
     } finally {
         if (mongoose.connection.readyState !== 0) {
             await mongoose.disconnect();
